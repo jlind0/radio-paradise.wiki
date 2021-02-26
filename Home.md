@@ -1,6 +1,5 @@
-# Welcome to the Unoffical [Radio Paradise] [Wiki]
+# Welcome to the Unoffical [Radio Paradise](http://radioparadise.com) [Wiki]
 
-[chat.rock.rp.development.exchange](http://chat.rock.rp.development.exchange)
-[meeting.teams.rock.rp.development.exchange](http://meeting.teams.rock.rp.development.exchange)
+
 
 

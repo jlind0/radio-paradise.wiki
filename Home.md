@@ -1,4 +1,4 @@
-# Welcome to the Unoffical [Radio Paradise](http://radioparadise.com) [Wiki]
+# Welcome to the Unoffical [Radio Paradise](http://radioparadise.com) Wiki
 
 
 
